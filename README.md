@@ -1,2 +1,2 @@
 # Power-BI
-![Tela] (power bi.png)]
+![Tela] (power bi.png)
